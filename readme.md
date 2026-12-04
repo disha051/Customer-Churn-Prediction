@@ -87,7 +87,6 @@ streamlit run app.py
 - Deploy the application online.
 - Add customer segmentation and retention recommendations.
 
-## Author
-Disha Nandwana
+## Project URL: 
+https://customer-churn-prediction-app5.streamlit.app/
 
-GitHub: https://github.com/disha051
